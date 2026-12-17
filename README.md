@@ -24,6 +24,7 @@ drafts. They write your own organic posts; they do not run ads or sell leads.
 ## The bundles
 
 - **[Roofing contractors and roofers](https://github.com/sergebulaev/roofing-social-media-skills)**: Roofing social media posts and social media marketing for roofing contractors. Signature skill: Storm Watch; checks: license and storm-claim.
+- **[Veterinarians and veterinary clinics](https://github.com/sergebulaev/veterinary-social-media-skills)**: Veterinary marketing and veterinary social media posts. Signature skill: Pet Risk Radar; checks: owner consent, no-diagnosis and claims.
 - **[Dentists and dental practices](https://github.com/sergebulaev/dental-social-media-skills)**: Dental social media marketing and dental marketing ideas. Signature skill: Benefits Countdown; checks: HIPAA and ADA Code.
 - **[Restaurant owners, chefs and restaurant managers](https://github.com/sergebulaev/restaurant-social-media-skills)**: Restaurant social media marketing and restaurant marketing ideas. Signature skill: Menu Calendar; checks: alcohol, all-in price and allergen.
 - **[Mortgage loan officers and mortgage brokers](https://github.com/sergebulaev/mortgage-social-media-skills)**: Mortgage broker social media and loan officer marketing. Signature skill: Thursday Rate Desk; checks: Reg Z and NMLS.
